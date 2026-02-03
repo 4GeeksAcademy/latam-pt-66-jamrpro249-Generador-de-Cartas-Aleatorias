@@ -1,5 +1,41 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
 body{
-    background: white;
+    background: rgb(0, 153, 48);
 }
+.card {
+    width: 300px;
+    height: 450px;
+    background-color: white;
+    border-radius: 15px;
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px;
+    font-size: 80px;
+}
+
+.top-suit { 
+    text-align: left; 
+}
+.number { 
+    text-align: center; 
+    font-weight: bold; 
+    flex-grow: 1; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+}
+.bottom-suit { 
+    text-align: left; 
+    transform: rotate(180deg); 
+}
+
+.corazon, .diamante { 
+    color: red; 
+}
+.trebol, .picas { 
+    color: black; 
+}
+
